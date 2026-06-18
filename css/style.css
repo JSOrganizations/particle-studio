@@ -1,0 +1,36 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#050008;overflow:hidden;font-family:system-ui,sans-serif;color:#fff;user-select:none}
+#canvas-wrap{position:fixed;inset:0}
+#ui{position:fixed;inset:0;pointer-events:none;display:flex;flex-direction:column;justify-content:space-between;padding:1.5rem}
+#top-bar{display:flex;justify-content:space-between;align-items:flex-start;pointer-events:all}
+#logo{font-size:13px;font-weight:600;letter-spacing:3px;color:rgba(255,255,255,0.5);text-transform:uppercase}
+#status-pill{background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:20px;padding:6px 14px;font-size:11px;color:rgba(255,255,255,0.4);letter-spacing:1px}
+#center-hint{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;pointer-events:none;transition:opacity 0.6s ease}
+#center-hint h1{font-size:clamp(22px,4vw,44px);font-weight:200;letter-spacing:8px;color:rgba(255,255,255,0.12);text-transform:uppercase}
+#center-hint p{font-size:12px;color:rgba(255,255,255,0.07);letter-spacing:3px;margin-top:8px}
+#bottom-area{pointer-events:all;display:flex;flex-direction:column;gap:12px;align-items:center}
+#controls-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.ctrl-btn{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;padding:8px 16px;font-size:11px;color:rgba(255,255,255,0.5);cursor:pointer;letter-spacing:1.5px;text-transform:uppercase;transition:all 0.2s;white-space:nowrap}
+.ctrl-btn:hover{background:rgba(255,100,150,0.15);border-color:rgba(255,100,150,0.3);color:rgba(255,150,180,0.9)}
+.ctrl-btn.active{background:rgba(255,100,150,0.2);border-color:rgba(255,100,150,0.5);color:rgba(255,180,200,1)}
+#input-wrap{width:90%;max-width:460px}
+#input-box{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:50px;padding:6px 8px 6px 24px;display:flex;align-items:center;gap:8px;transition:all 0.3s}
+#input-box:focus-within{background:rgba(255,255,255,0.1);border-color:rgba(255,100,150,0.4);box-shadow:0 0 30px rgba(255,80,130,0.1)}
+#morphText{flex:1;background:transparent;border:none;padding:10px 4px;color:rgba(255,255,255,0.9);font-size:15px;font-weight:400;letter-spacing:2px;text-align:center}
+#morphText:focus{outline:none}
+#morphText::placeholder{color:rgba(255,255,255,0.2);font-weight:300}
+#clear-btn{background:rgba(255,255,255,0.08);border:none;border-radius:50%;width:34px;height:34px;color:rgba(255,255,255,0.4);cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all 0.2s}
+#clear-btn:hover{background:rgba(255,100,150,0.2);color:rgba(255,180,200,0.9)}
+#color-row{display:flex;gap:8px;justify-content:center}
+.color-dot{width:22px;height:22px;border-radius:50%;cursor:pointer;border:2px solid transparent;transition:all 0.2s;flex-shrink:0}
+.color-dot:hover,.color-dot.active{transform:scale(1.25);border-color:rgba(255,255,255,0.6)}
+#speed-wrap{display:flex;align-items:center;gap:10px;font-size:11px;color:rgba(255,255,255,0.3);letter-spacing:1px}
+#speedRange{-webkit-appearance:none;appearance:none;width:100px;height:3px;background:rgba(255,255,255,0.1);border-radius:3px;outline:none;cursor:pointer}
+#speedRange::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:14px;height:14px;border-radius:50%;background:rgba(255,120,160,0.8);cursor:pointer}
+#particle-count-wrap{display:flex;align-items:center;gap:10px;font-size:11px;color:rgba(255,255,255,0.3);letter-spacing:1px}
+#particleRange{-webkit-appearance:none;appearance:none;width:100px;height:3px;background:rgba(255,255,255,0.1);border-radius:3px;outline:none;cursor:pointer}
+#particleRange::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:14px;height:14px;border-radius:50%;background:rgba(255,120,160,0.8);cursor:pointer}
+#toast{position:fixed;top:80px;left:50%;transform:translateX(-50%);background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:20px;padding:8px 20px;font-size:12px;color:rgba(255,255,255,0.7);letter-spacing:1px;opacity:0;pointer-events:none;transition:opacity 0.4s;z-index:999}
+#fps{position:fixed;top:1.5rem;right:1.5rem;font-size:10px;color:rgba(255,255,255,0.2);letter-spacing:1px}
+#rotate-indicator{position:fixed;bottom:160px;right:1.5rem;font-size:10px;color:rgba(255,255,255,0.2);letter-spacing:1px;text-align:right}
+#keyboard-hints{position:fixed;bottom:20px;left:1.5rem;font-size:10px;color:rgba(255,255,255,0.12);letter-spacing:1px;line-height:1.8}

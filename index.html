@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Particle Heart Studio</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="canvas-wrap"></div>
+
+<div id="center-hint">
+  <h1>Particle Studio</h1>
+  <p>Move mouse &bull; Drag to rotate &bull; Scroll to zoom</p>
+</div>
+
+<div id="ui">
+  <div id="top-bar">
+    <div id="logo">Particle Studio</div>
+    <div id="status-pill">HEART</div>
+  </div>
+  <div id="bottom-area">
+    <div id="color-row">
+      <div class="color-dot active" style="background:linear-gradient(135deg,#ff6b9d,#ff4466)" data-palette="pink" title="Rose"></div>
+      <div class="color-dot" style="background:linear-gradient(135deg,#6b9dff,#4466ff)" data-palette="blue" title="Ocean"></div>
+      <div class="color-dot" style="background:linear-gradient(135deg,#6bffb8,#44ff88)" data-palette="green" title="Aurora"></div>
+      <div class="color-dot" style="background:linear-gradient(135deg,#ffb86b,#ff8844)" data-palette="fire" title="Fire"></div>
+      <div class="color-dot" style="background:linear-gradient(135deg,#d46bff,#9944ff)" data-palette="purple" title="Galaxy"></div>
+      <div class="color-dot" style="background:linear-gradient(135deg,#ffffff,#bbbbbb)" data-palette="white" title="Snow"></div>
+    </div>
+    <div id="controls-row">
+      <button class="ctrl-btn active" data-shape="heart">Heart</button>
+      <button class="ctrl-btn" data-shape="sphere">Sphere</button>
+      <button class="ctrl-btn" data-shape="dna">DNA</button>
+      <button class="ctrl-btn" data-shape="galaxy">Galaxy</button>
+      <button class="ctrl-btn" data-shape="wave">Wave</button>
+      <button class="ctrl-btn" data-shape="cube">Cube</button>
+    </div>
+    <div style="display:flex;gap:20px;align-items:center;justify-content:center;flex-wrap:wrap">
+      <div id="speed-wrap">
+        <span>SPEED</span>
+        <input type="range" id="speedRange" min="1" max="10" value="5">
+        <span id="speedVal">5</span>
+      </div>
+      <div id="particle-count-wrap">
+        <span>SIZE</span>
+        <input type="range" id="particleRange" min="1" max="10" value="5">
+        <span id="particleVal">5</span>
+      </div>
+      <button class="ctrl-btn" id="autoRotateBtn">Auto Rotate</button>
+      <button class="ctrl-btn" id="repelBtn">Attract Mode</button>
+      <button class="ctrl-btn" id="screenshot-btn">Screenshot</button>
+    </div>
+    <div id="input-wrap">
+      <div id="input-box">
+        <input type="text" id="morphText" placeholder="Type any name or word..." maxlength="20" autocomplete="off" spellcheck="false">
+        <button id="clear-btn" title="Clear">&#x2715;</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="toast"></div>
+<div id="fps">FPS: --</div>
+<div id="rotate-indicator"></div>
+<div id="keyboard-hints">
+  H &mdash; Heart &nbsp;&nbsp; R &mdash; Rotate &nbsp;&nbsp; ESC &mdash; Reset
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
