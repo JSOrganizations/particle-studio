@@ -60,7 +60,7 @@ No build tools or servers are required! This project runs entirely on client-sid
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/YOUR-USERNAME/particle-studio.git
+    git clone https://github.com/JSOrganizations/particle-studio.git
     cd particle-studio
     ```
 
@@ -94,7 +94,7 @@ No build tools or servers are required! This project runs entirely on client-sid
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome!
-Feel free to check the [issues page](https://github.com/YOUR-USERNAME/particle-studio/issues) if you want to contribute.
+Feel free to check the [issues page](https://github.com/JSOrganizations/particle-studio/issues) if you want to contribute.
 
 1. Fork the Project
 2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
